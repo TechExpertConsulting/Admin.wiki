@@ -6,8 +6,8 @@ These steps can be performed using the Git command line and/or the Eclipse eGit 
 
 The following are pre-conditions: 
 
-1. A product repository--referred to here as "RemoteProduct"--has been created and contains a branch called "Master" which is always to be considered a stable deployable code base.
-2. At the beginning of each sprint, a new release branch will be created--called "RemoteRelease"--by pulling from the Master branch.
+1. A product repository--referred to here as "RemoteProduct"--has been created and contains a branch called "Master" which is always considered a stable deployable code base.
+2. At the beginning of each sprint, a new release branch will be created--called "RemoteRelease"--by pulling from the Master branch. _Depending upon the adopted practices for a give product team, this branch can be used to deploy to a staging environment or directly to production (if using Continuous Deployment practices)._
 3. Each developer has installed Git locally and created a local Git repository--referred to here as "LocalRelease"--by initially cloning the RemoteProduct repository and RemoteRelease branch.
 
 Triggering Event: A developer is assigned to work on an issue (in GitHub an issue corresponds to a bug, enhancement request, or feature/user story).
