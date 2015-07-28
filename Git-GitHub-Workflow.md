@@ -1,4 +1,6 @@
-The following describes the recommended process and steps for maintaining, managing and reviewing source code. These steps can be performed using the Git command line and/or the Eclipse eGit plugin. The following are pre-conditions: 
+The following describes the recommended process and steps for maintaining, managing and reviewing source code. These steps can be performed using the Git command line and/or the Eclipse eGit plugin within a developer's local environment. 
+
+The following are pre-conditions: 
 1. A development team product repository has been created in GitHub with an initial branch called "RemoteRelease"--this is the source of record from which a given release will be published. This will be referred to here as "RemoteProduct".
 2. Each developer has installed Git locally and created a local Git repository--referred to here as "LocalRelease"--by initially cloning the RemoteProduct repository and RemoteRelease branch.
 
