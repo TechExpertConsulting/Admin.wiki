@@ -2,13 +2,13 @@ The following describes the recommended process and steps for maintaining, manag
 
 The following are pre-conditions: 
 
-1. A development team product repository has been created in GitHub with an initial branch called "RemoteRelease"--this is the source of record from which a given release will be published. This will be referred to here as "RemoteProduct".
-
-2. Each developer has installed Git locally and created a local Git repository--referred to here as "LocalRelease"--by initially cloning the RemoteProduct repository and RemoteRelease branch.
+1. A product repository--referred to here as "RemoteProduct"--has been created and contains a branch called "Master" which is always to be considered a stable code base.
+2. At the beginning of each sprint, a new release branch will be created--called "RemoteRelease"--by pulling from the Master branch.
+3. Each developer has installed Git locally and created a local Git repository--referred to here as "LocalRelease"--by initially cloning the RemoteProduct repository and RemoteRelease branch.
 
 Triggering Event: A developer is assigned to work on an issue (in GitHub an issue corresponds to a bug, enhancement request, or feature/user story).
 
-1. In GitHub (remote environment), the developer navigates to the RemoteProduct repository and creates a new branch--referred to here as "RemoteIssue".
+1. In GitHub (remote environment), the developer navigates to the RemoteProduct repository and creates a new branch--referred to here as "RemoteIssue" from the "RemoteRelease" branch.
 2. In Git (local), the developer navigates to the LocalRelease repository and creates a new branch--referred to here as "LocalIssue".
 3. In the developer's local development environment, the developer writes code and performs testing locally until the developer is ready to have their code reviewed.
 4. In the developer's local development environment (using either the Git command line interface or an IDE/Eclipse plugin), the developer commits the new/changed code to their local repository (Repository: LocalRelease).
