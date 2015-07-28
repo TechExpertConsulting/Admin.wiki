@@ -1,0 +1,18 @@
+The following describes the recommended process and steps for maintaining, managing and reviewing source code. These steps can be performed using the Git command line and/or the Eclipse eGit plugin. The following are pre-conditions: 
+1. A development team product repository has been created in GitHub with an initial branch called "RemoteRelease"--this is the source of record from which a given release will be published. This will be referred to here as "RemoteProduct".
+2. Each developer has installed Git locally and created a local Git repository--referred to here as "LocalRelease"--by initially cloning the RemoteProduct repository and RemoteRelease branch.
+
+Triggering Event: A developer is assigned to work on an issue (in GitHub an issue corresponds to a bug, enhancement request, or feature/user story).
+
+1. In GitHub (remote environment), the developer navigates to the RemoteProduct repository and creates a new branch--referred to here as "RemoteIssue".
+2. In Git (local), the developer navigates to the LocalRelease repository and creates a new branch--referred to here as "LocalIssue".
+3. In the developer's local development environment, the developer writes code and performs testing locally until the developer is ready to have their code reviewed.
+4. In the developer's local development environment (using either the Git command line interface or an IDE/Eclipse plugin), the developer commits the new/changed code to their local repository (Repository: LocalRelease).
+5. In the developer's local development environment (using either the Git command line interface or an IDE/Eclipse plugin), the developer pushes the new/changed code to the remote repository (Repository: RemoteProduct, Base Branch: RemoteIssue).
+6. In GitHub (remote environment), the developer navigates to the issue branch for the release repository (Repository: RemoteProduct, Branch: RemoteIssue) and creates a Pull Request with an explanation of the changes being submitted for review.
+7. In GitHub (remote environment), the team reviews the Pull Request until it is determined the code is ready to be incorporated into the code base for the release.
+8. In GitHub (remote environment), the release manager (or a designate) merges the Pull Request into the Master branch (Repository: RemoteProduct, Base Branch: RemoteRelease, Merge Branch: RemoteIssue).
+9. In GitHub (remote environment), the release manager (or a designate) deletes the issue branch (Repository: RemoteProduct, Branch: RemoteIssue).
+10. In Git (local environment), the developer deletes the local branch (Repository: LocalRelease, Branch: LocalIssue).
+
+When the Release Backlog has been completely addressed and all code has been reviewed and merged into the code base (Repository: RemoteProduct, Branch: RemoteRelease) then the Release Manager (or a designate) will change permissions on the release branch (Repository: RemoteProduct, Branch: RemoteRelease) to be "read only" to prevent further modifications to the code base for the release. A new remote branch will be created for the next release.
