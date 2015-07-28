@@ -2,7 +2,7 @@ The following describes the recommended process and steps for maintaining, manag
 
 The following are pre-conditions: 
 
-1. A product repository--referred to here as "RemoteProduct"--has been created and contains a branch called "Master" which is always to be considered a stable code base.
+1. A product repository--referred to here as "RemoteProduct"--has been created and contains a branch called "Master" which is always to be considered a stable deployable code base.
 2. At the beginning of each sprint, a new release branch will be created--called "RemoteRelease"--by pulling from the Master branch.
 3. Each developer has installed Git locally and created a local Git repository--referred to here as "LocalRelease"--by initially cloning the RemoteProduct repository and RemoteRelease branch.
 
