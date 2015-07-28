@@ -19,8 +19,14 @@ Triggering Event: A developer is assigned to work on an issue (in GitHub an issu
 5. In the developer's local development environment (using either the Git command line interface or an IDE/Eclipse plugin), the developer pushes the new/changed code to the remote repository (Repository: RemoteProduct, Base Branch: RemoteIssue).
 6. In GitHub (remote environment), the developer navigates to the issue branch for the release repository (Repository: RemoteProduct, Branch: RemoteIssue) and creates a Pull Request with an explanation of the changes being submitted for review.
 7. In GitHub (remote environment), the team reviews the Pull Request until it is determined the code is ready to be incorporated into the code base for the release.
-8. In GitHub (remote environment), the release manager (or a designate) merges the Pull Request into the Master branch (Repository: RemoteProduct, Base Branch: RemoteRelease, Merge Branch: RemoteIssue).
+8. In GitHub (remote environment), the release manager (or a designate) merges the Pull Request into the Master branch (Repository: RemoteProduct, Base Branch: RemoteRelease, Merge Branch: RemoteIssue) and closes the corresponding Issue.
 9. In GitHub (remote environment), the release manager (or a designate) deletes the issue branch (Repository: RemoteProduct, Branch: RemoteIssue).
 10. In Git (local environment), the developer deletes the local branch (Repository: LocalRelease, Branch: LocalIssue).
 
-When the Release Backlog has been completely addressed and all code has been reviewed and merged into the code base (Repository: RemoteProduct, Branch: RemoteRelease) then the Release Manager (or a designate) will change permissions on the release branch (Repository: RemoteProduct, Branch: RemoteRelease) to be "read only" to prevent further modifications to the code base for the release. A new remote branch will be created for the next release.
+### SCRUM
+Product Backlog --< Release Backlog --< Sprint Backlog
+
+Backlog: The set of enhancement requests, bugs, and features to be addressed relative to a given Product/Release/Sprint.
+
+The Product Manager defines and manages the Product Backlog.
+The Scrum Master (aka Project Manager) defines and manages the Release and Sprint Backlogs.
