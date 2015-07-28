@@ -1,4 +1,4 @@
-The following describes the recommended process and steps for maintaining, managing and reviewing source code. These steps can be performed using the Git command line and/or the Eclipse eGit plugin within a developer's local environment. 
+The following describes the recommended process and steps for maintaining, managing and reviewing source code. Also refer to the prior to [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/) guide. These steps can be performed using the Git command line and/or the Eclipse eGit plugin within a developer's local environment. 
 
 The following are pre-conditions: 
 
