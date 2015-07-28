@@ -1,5 +1,5 @@
 Welcome to the Admin wiki!
 
-Anticipated pages:
-1) Recommended Git/GitHub Workflow 
-2) Commentaries on Specific Technologies
+[Workflow for Git/GitHub Code Changes](https://github.com/TechExpertConsulting/Admin/wiki/Git-GitHub-Workflow) 
+
+Commentaries on Specific Technologies
